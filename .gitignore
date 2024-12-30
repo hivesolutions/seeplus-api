@@ -2,6 +2,9 @@
 
 .DS_Store
 
+/.env
+/.venv
+
 /dist
 /build
 /src/seeplus_api.egg-info

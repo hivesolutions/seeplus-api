@@ -1,6 +1,6 @@
 # [Seeplus API](http://seeplus-api.hive.pt)
 
-The Seeplus API client for Python.
+The [Seeplus](https://www.inovretail.com) API client for Python.
 
 ## Configuration
 
