@@ -14,7 +14,7 @@ and this project adheres to
 
 ### Changed
 
-*
+* Python release candidate removed from the continuous integration pipeline
 
 ### Fixed
 
