@@ -15,6 +15,7 @@ and this project adheres to
 ### Changed
 
 * Python release candidate removed from the continuous integration pipeline
+* Latest version of the checkout action in the CI workflows
 
 ### Fixed
 
