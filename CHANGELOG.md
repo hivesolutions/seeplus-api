@@ -17,6 +17,7 @@ and this project adheres to
 * Python release candidate removed from the continuous integration pipeline
 * Latest version of the checkout action in the CI workflows
 * Titles in the steps of the CI workflows
+* Line endings of the files normalized to LF
 
 ### Fixed
 
